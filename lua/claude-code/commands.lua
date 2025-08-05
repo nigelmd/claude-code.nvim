@@ -32,7 +32,7 @@ function M.register_commands(claude_code)
 
   -- Add version command
   vim.api.nvim_create_user_command('ClaudeCodeVersion', function()
-    vim.notify('Claude Code version: ' .. claude_code.version(), vim.log.levels.INFO)
+    vim.notify('Claude Code version: ' .. claude_code.get_version(), vim.log.levels.INFO)
   end, { desc = 'Display Claude Code version' })
 end
 
